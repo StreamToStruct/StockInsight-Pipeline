@@ -1,0 +1,7 @@
+[
+  {"symbol":"AAPL",        "buy_price":175.50, "quantity":10, "target_price":220, "stop_loss":160, "note":"Long term"},
+  {"symbol":"MSFT",        "buy_price":380.00, "quantity":6,  "target_price":450, "stop_loss":350, "note":"Stable"},
+  {"symbol":"TSLA",        "buy_price":220.00, "quantity":4,  "target_price":280, "stop_loss":190, "note":"High risk"},
+  {"symbol":"RELIANCE.NS", "buy_price":2450.0, "quantity":5,  "target_price":3000,"stop_loss":2200,"note":"Core Indian"},
+  {"symbol":"TCS.NS",      "buy_price":3800.0, "quantity":3,  "target_price":4200,"stop_loss":3500,"note":"IT sector"}
+]

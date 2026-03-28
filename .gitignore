@@ -1,0 +1,28 @@
+# SECURITY — never push these
+.env
+*.env
+.env.local
+.env.backup
+
+# Database — contains your real stock data and personal watchlist
+stocks.db
+
+# Output files — auto-generated, no need to push
+output/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Parquet files
+*.parquet
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Logs
+alerts.log
