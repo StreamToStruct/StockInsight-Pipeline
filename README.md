@@ -186,4 +186,4 @@ with the most recent closing prices.
 
 ---
 
-*Built by [Your Name] — Data Engineering Portfolio Project 1 of 12*
+*Built by Haseena Syed — Data Engineering Project *
